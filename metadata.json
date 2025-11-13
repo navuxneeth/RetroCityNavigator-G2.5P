@@ -1,0 +1,7 @@
+{
+  "name": "Retro City Navigator",
+  "description": "An app that uses Google Maps data via Gemini to generate retro-style navigation guides for any city. Users can learn routes, find spots, and save their guides for future reference.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
